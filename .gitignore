@@ -1,0 +1,11 @@
+# Archivos compilados
+bin/
+
+# Datos personales de usuarios (correos, sales y hashes)
+usuarios.txt
+datos/
+
+# Sistema y editor
+.DS_Store
+Thumbs.db
+*.tmp
