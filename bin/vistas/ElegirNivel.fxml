@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- Elegir la dificultad. Despues se abre ElegirTiempo con los tiempos de esa dificultad. -->
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="440.0" prefWidth="600.0" style="-fx-background-color: WHITE;" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controladores.ElegirNivelController">
+   <children>
+      <BorderPane prefHeight="58.0" prefWidth="600.0" style="-fx-background-color: #ffdf8b;">
+         <left>
+            <Label alignment="CENTER" prefHeight="37.0" prefWidth="105.0" text="SiaPP" BorderPane.alignment="CENTER">
+               <font>
+                  <Font name="System Bold" size="28.0" />
+               </font>
+            </Label>
+         </left>
+         <right>
+            <Button mnemonicParsing="false" onAction="#volver" style="-fx-background-color: WHITE; -fx-background-radius: 10;" text="Back" BorderPane.alignment="CENTER">
+               <font>
+                  <Font name="System Bold" size="14.0" />
+               </font>
+               <BorderPane.margin>
+                  <Insets right="16.0" />
+               </BorderPane.margin>
+            </Button>
+         </right>
+      </BorderPane>
+      <Label fx:id="titulo" layoutX="40.0" layoutY="80.0" text="FlashCards · Choose your level">
+         <font>
+            <Font name="System Bold" size="20.0" />
+         </font>
+      </Label>
+      <VBox layoutX="40.0" layoutY="135.0" prefWidth="267.0" spacing="28.0">
+         <children>
+            <Button maxWidth="Infinity" mnemonicParsing="false" onAction="#facil" prefHeight="61.0" style="-fx-background-color: #ffdf8b;" text="Easy">
+               <font>
+                  <Font name="System Bold" size="21.0" />
+               </font>
+            </Button>
+            <Button maxWidth="Infinity" mnemonicParsing="false" onAction="#medio" prefHeight="61.0" style="-fx-background-color: #ffdf8b;" text="Medium">
+               <font>
+                  <Font name="System Bold" size="21.0" />
+               </font>
+            </Button>
+            <Button maxWidth="Infinity" mnemonicParsing="false" onAction="#dificil" prefHeight="61.0" style="-fx-background-color: #ffdf8b;" text="Hard">
+               <font>
+                  <Font name="System Bold" size="21.0" />
+               </font>
+            </Button>
+         </children>
+      </VBox>
+      <ImageView fitHeight="181.0" fitWidth="185.0" layoutX="360.0" layoutY="170.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../imagenes/Erizo2.jpg" />
+         </image>
+      </ImageView>
+   </children>
+</AnchorPane>

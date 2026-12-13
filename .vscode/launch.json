@@ -1,0 +1,19 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Abrir SiaPP",
+            "request": "launch",
+            "mainClass": "app.App",
+            "vmArgs": "--module-path C:/java/javafx-sdk-21.0.12/lib --add-modules javafx.controls,javafx.fxml,javafx.media",
+            "classPaths": [
+                "$Auto",
+                "${workspaceFolder}/src"
+            ],
+            "cwd": "${workspaceFolder}",
+            "encoding": "UTF-8",
+            "console": "integratedTerminal"
+        }
+    ]
+}

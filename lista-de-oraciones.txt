@@ -1,0 +1,240 @@
+== Easy · Present Simple  (pista: Use the base form. Add -s or -es with he, she or it.)
+  I ___ video games every day.                               -> play                         | I play video games every day.
+  She ___ lunch every day.                                   -> eats                         | She eats lunch every day.
+  They ___ a book every day.                                 -> read                         | They read a book every day.
+  He ___ a letter every day.                                 -> writes                       | He writes a letter every day.
+  We ___ in the park every day.                              -> run                          | We run in the park every day.
+  You ___ with friends every day.                            -> talk                         | You talk with friends every day.
+  I ___ to music every day.                                  -> listen                       | I listen to music every day.
+  She ___ a question every day.                              -> asks                         | She asks a question every day.
+  They ___ the phone every day.                              -> answer                       | They answer the phone every day.
+  He ___ English every day.                                  -> learns                       | He learns English every day.
+  We ___ in the afternoon every day.                         -> sleep                        | We sleep in the afternoon every day.
+  You ___ mathematics every day.                              -> practice                    | You practice the mathematics.
+  I ___ at school every day.                                 -> dance                        | I dance at school often.
+  She ___ a song every day.                                  -> sings                        | She sings a song every day.
+  They ___ math every day.                                   -> teach                        | They teach math every day.
+== Easy · Present Continuous  (pista: Use am/is/are + the verb + -ing.)
+  I ___ video games right now.                               -> am playing                   | I am playing video games right now.
+  She ___ lunch right now.                                   -> is eating                    | She is eating lunch right now.
+  They ___ a book right now.                                 -> are reading                  | They are reading a book right now.
+  He ___ a letter right now.                                 -> is writing                   | He is writing a letter right now.
+  We ___ in the park right now.                              -> are running                  | We are running in the park right now.
+  You ___ with friends right now.                            -> are talking                  | You are talking with friends right now.
+  I ___ to music right now.                                  -> am listening                 | I am listening to music right now.
+  She ___ a question right now.                              -> is asking                    | She is asking a question right now.
+  They ___ the phone right now.                              -> are answering                | They are answering the phone right now.
+  He ___ English right now.                                  -> is learning                  | He is learning English right now.
+  We ___ in the afternoon right now.                         -> are sleeping                 | We are sleeping in the afternoon right now.
+  You ___ the guitar right now.                              -> are practicing               | You are practicing the guitar right now.
+  I ___ at school right now.                                 -> am dancing                   | I am dancing at school right now.
+  She ___ a song right now.                                  -> is singing                   | She is singing a song right now.
+  They ___ math right now.                                   -> are teaching                 | They are teaching math right now.
+== Easy · Past Simple  (pista: Add -ed, or use the irregular past form.)
+  I ___ video games yesterday.                               -> played                       | I played video games yesterday.
+  She ___ lunch yesterday.                                   -> ate                          | She ate lunch yesterday.
+  They ___ a book yesterday.                                 -> read                         | They read a book yesterday.
+  He ___ a letter yesterday.                                 -> wrote                        | He wrote a letter yesterday.
+  We ___ in the park yesterday.                              -> ran                          | We ran in the park yesterday.
+  You ___ with friends yesterday.                            -> talked                       | You talked with friends yesterday.
+  I ___ to music yesterday.                                  -> listened                     | I listened to music yesterday.
+  She ___ a question yesterday.                              -> asked                        | She asked a question yesterday.
+  They ___ the phone yesterday.                              -> answered                     | They answered the phone yesterday.
+  He ___ English yesterday.                                  -> learned / learnt             | He learned English yesterday.
+  We ___ in the afternoon yesterday.                         -> slept                        | We slept in the afternoon yesterday.
+  You ___ the guitar yesterday.                              -> practiced                    | You practiced the guitar yesterday.
+  I ___ at school yesterday.                                 -> danced                       | I danced at school yesterday.
+  She ___ a song yesterday.                                  -> sang                         | She sang a song yesterday.
+  They ___ math yesterday.                                   -> taught                       | They taught math yesterday.
+== Easy · Future Simple  (pista: Use will + the base form of the verb.)
+  I ___ video games tomorrow.                                -> will play                    | I will play video games tomorrow.
+  She ___ lunch tomorrow.                                    -> will eat                     | She will eat lunch tomorrow.
+  They ___ a book tomorrow.                                  -> will read                    | They will read a book tomorrow.
+  He ___ a letter tomorrow.                                  -> will write                   | He will write a letter tomorrow.
+  We ___ in the park tomorrow.                               -> will run                     | We will run in the park tomorrow.
+  You ___ with friends tomorrow.                             -> will talk                    | You will talk with friends tomorrow.
+  I ___ to music tomorrow.                                   -> will listen                  | I will listen to music tomorrow.
+  She ___ a question tomorrow.                               -> will ask                     | She will ask a question tomorrow.
+  They ___ the phone tomorrow.                               -> will answer                  | They will answer the phone tomorrow.
+  He ___ English tomorrow.                                   -> will learn                   | He will learn English tomorrow.
+  We ___ in the afternoon tomorrow.                          -> will sleep                   | We will sleep in the afternoon tomorrow.
+  You ___ the guitar tomorrow.                               -> will practice                | You will practice the guitar tomorrow.
+  I ___ at school tomorrow.                                  -> will dance                   | I will dance at school tomorrow.
+  She ___ a song tomorrow.                                   -> will sing                    | She will sing a song tomorrow.
+  They ___ math tomorrow.                                    -> will teach                   | They will teach math tomorrow.
+== Easy · Future (Going to)  (pista: Use am/is/are + going to + the base form of the verb.)
+  I ___ video games next week.                               -> am going to play             | I am going to play video games next week.
+  She ___ lunch next week.                                   -> is going to eat              | She is going to eat lunch next week.
+  They ___ a book next week.                                 -> are going to read            | They are going to read a book next week.
+  He ___ a letter next week.                                 -> is going to write            | He is going to write a letter next week.
+  We ___ in the park next week.                              -> are going to run             | We are going to run in the park next week.
+  You ___ with friends next week.                            -> are going to talk            | You are going to talk with friends next week.
+  I ___ to music next week.                                  -> am going to listen           | I am going to listen to music next week.
+  She ___ a question next week.                              -> is going to ask              | She is going to ask a question next week.
+  They ___ the phone next week.                              -> are going to answer          | They are going to answer the phone next week.
+  He ___ English next week.                                  -> is going to learn            | He is going to learn English next week.
+  We ___ in the afternoon next week.                         -> are going to sleep           | We are going to sleep in the afternoon next week.
+  You ___ the guitar next week.                              -> are going to practice        | You are going to practice the guitar next week.
+  I ___ at school next week.                                 -> am going to dance            | I am going to dance at school next week.
+  She ___ a song next week.                                  -> is going to sing             | She is going to sing a song next week.
+  They ___ math next week.                                   -> are going to teach           | They are going to teach math next week.
+== Medium · Past Continuous  (pista: Use was/were + the verb + -ing.)
+  I ___ video games last night.                              -> was playing                  | I was playing video games last night.
+  She ___ lunch last night.                                  -> was eating                   | She was eating lunch last night.
+  They ___ a book last night.                                -> were reading                 | They were reading a book last night.
+  He ___ a letter last night.                                -> was writing                  | He was writing a letter last night.
+  We ___ in the park last night.                             -> were running                 | We were running in the park last night.
+  You ___ with friends last night.                           -> were talking                 | You were talking with friends last night.
+  I ___ to music last night.                                 -> was listening                | I was listening to music last night.
+  She ___ a question last night.                             -> was asking                   | She was asking a question last night.
+  They ___ the phone last night.                             -> were answering               | They were answering the phone last night.
+  He ___ English last night.                                 -> was learning                 | He was learning English last night.
+  We ___ in the afternoon last night.                        -> were sleeping                | We were sleeping in the afternoon last night.
+  You ___ the guitar last night.                             -> were practicing              | You were practicing the guitar last night.
+  I ___ at school last night.                                -> was dancing                  | I was dancing at school last night.
+  She ___ a song last night.                                 -> was singing                  | She was singing a song last night.
+  They ___ math last night.                                  -> were teaching                | They were teaching math last night.
+== Medium · Present Perfect  (pista: Use have/has + the past participle.)
+  I ___ video games many times.                              -> have played                  | I have played video games many times.
+  She ___ lunch many times.                                  -> has eaten                    | She has eaten lunch many times.
+  They ___ a book many times.                                -> have read                    | They have read a book many times.
+  He ___ a letter many times.                                -> has written                  | He has written a letter many times.
+  We ___ in the park many times.                             -> have run                     | We have run in the park many times.
+  You ___ with friends many times.                           -> have talked                  | You have talked with friends many times.
+  I ___ to music many times.                                 -> have listened                | I have listened to music many times.
+  She ___ a question many times.                             -> has asked                    | She has asked a question many times.
+  They ___ the phone many times.                             -> have answered                | They have answered the phone many times.
+  He ___ English many times.                                 -> has learned / has learnt     | He has learned English many times.
+  We ___ in the afternoon many times.                        -> have slept                   | We have slept in the afternoon many times.
+  You ___ the guitar many times.                             -> have practiced               | You have practiced the guitar many times.
+  I ___ at school many times.                                -> have danced                  | I have danced at school many times.
+  She ___ a song many times.                                 -> has sung                     | She has sung a song many times.
+  They ___ math many times.                                  -> have taught                  | They have taught math many times.
+== Medium · Past Perfect  (pista: Use had + the past participle.)
+  I ___ video games before dinner.                           -> had played                   | I had played video games before dinner.
+  She ___ lunch before dinner.                               -> had eaten                    | She had eaten lunch before dinner.
+  They ___ a book before dinner.                             -> had read                     | They had read a book before dinner.
+  He ___ a letter before dinner.                             -> had written                  | He had written a letter before dinner.
+  We ___ in the park before dinner.                          -> had run                      | We had run in the park before dinner.
+  You ___ with friends before dinner.                        -> had talked                   | You had talked with friends before dinner.
+  I ___ to music before dinner.                              -> had listened                 | I had listened to music before dinner.
+  She ___ a question before dinner.                          -> had asked                    | She had asked a question before dinner.
+  They ___ the phone before dinner.                          -> had answered                 | They had answered the phone before dinner.
+  He ___ English before dinner.                              -> had learned / had learnt     | He had learned English before dinner.
+  We ___ in the afternoon before dinner.                     -> had slept                    | We had slept in the afternoon before dinner.
+  You ___ the guitar before dinner.                          -> had practiced                | You had practiced the guitar before dinner.
+  I ___ at school before dinner.                             -> had danced                   | I had danced at school before dinner.
+  She ___ a song before dinner.                              -> had sung                     | She had sung a song before dinner.
+  They ___ math before dinner.                               -> had taught                   | They had taught math before dinner.
+== Medium · Future Continuous  (pista: Use will be + the verb + -ing.)
+  I ___ video games at this time tomorrow.                   -> will be playing              | I will be playing video games at this time tomorrow.
+  She ___ lunch at this time tomorrow.                       -> will be eating               | She will be eating lunch at this time tomorrow.
+  They ___ a book at this time tomorrow.                     -> will be reading              | They will be reading a book at this time tomorrow.
+  He ___ a letter at this time tomorrow.                     -> will be writing              | He will be writing a letter at this time tomorrow.
+  We ___ in the park at this time tomorrow.                  -> will be running              | We will be running in the park at this time tomorrow.
+  You ___ with friends at this time tomorrow.                -> will be talking              | You will be talking with friends at this time tomorrow.
+  I ___ to music at this time tomorrow.                      -> will be listening            | I will be listening to music at this time tomorrow.
+  She ___ a question at this time tomorrow.                  -> will be asking               | She will be asking a question at this time tomorrow.
+  They ___ the phone at this time tomorrow.                  -> will be answering            | They will be answering the phone at this time tomorrow.
+  He ___ English at this time tomorrow.                      -> will be learning             | He will be learning English at this time tomorrow.
+  We ___ in the afternoon at this time tomorrow.             -> will be sleeping             | We will be sleeping in the afternoon at this time tomorrow.
+  You ___ the guitar at this time tomorrow.                  -> will be practicing           | You will be practicing the guitar at this time tomorrow.
+  I ___ at school at this time tomorrow.                     -> will be dancing              | I will be dancing at school at this time tomorrow.
+  She ___ a song at this time tomorrow.                      -> will be singing              | She will be singing a song at this time tomorrow.
+  They ___ math at this time tomorrow.                       -> will be teaching             | They will be teaching math at this time tomorrow.
+== Medium · Conditional Simple  (pista: Use would + the base form of the verb.)
+  I ___ video games if it were possible.                     -> would play                   | I would play video games if it were possible.
+  She ___ lunch if it were possible.                         -> would eat                    | She would eat lunch if it were possible.
+  They ___ a book if it were possible.                       -> would read                   | They would read a book if it were possible.
+  He ___ a letter if it were possible.                       -> would write                  | He would write a letter if it were possible.
+  We ___ in the park if it were possible.                    -> would run                    | We would run in the park if it were possible.
+  You ___ with friends if it were possible.                  -> would talk                   | You would talk with friends if it were possible.
+  I ___ to music if it were possible.                        -> would listen                 | I would listen to music if it were possible.
+  She ___ a question if it were possible.                    -> would ask                    | She would ask a question if it were possible.
+  They ___ the phone if it were possible.                    -> would answer                 | They would answer the phone if it were possible.
+  He ___ English if it were possible.                        -> would learn                  | He would learn English if it were possible.
+  We ___ in the afternoon if it were possible.               -> would sleep                  | We would sleep in the afternoon if it were possible.
+  You ___ the guitar if it were possible.                    -> would practice               | You would practice the guitar if it were possible.
+  I ___ at school if it were possible.                       -> would dance                  | I would dance at school if it were possible.
+  She ___ a song if it were possible.                        -> would sing                   | She would sing a song if it were possible.
+  They ___ math if it were possible.                         -> would teach                  | They would teach math if it were possible.
+== Hard · Present Perfect Continuous  (pista: Use have/has + been + the verb + -ing.)
+  I ___ video games for two hours.                           -> have been playing            | I have been playing video games for two hours.
+  She ___ lunch for two hours.                               -> has been eating              | She has been eating lunch for two hours.
+  They ___ a book for two hours.                             -> have been reading            | They have been reading a book for two hours.
+  He ___ a letter for two hours.                             -> has been writing             | He has been writing a letter for two hours.
+  We ___ in the park for two hours.                          -> have been running            | We have been running in the park for two hours.
+  You ___ with friends for two hours.                        -> have been talking            | You have been talking with friends for two hours.
+  I ___ to music for two hours.                              -> have been listening          | I have been listening to music for two hours.
+  She ___ a question for two hours.                          -> has been asking              | She has been asking a question for two hours.
+  They ___ the phone for two hours.                          -> have been answering          | They have been answering the phone for two hours.
+  He ___ English for two hours.                              -> has been learning            | He has been learning English for two hours.
+  We ___ in the afternoon for two hours.                     -> have been sleeping           | We have been sleeping in the afternoon for two hours.
+  You ___ the guitar for two hours.                          -> have been practicing         | You have been practicing the guitar for two hours.
+  I ___ at school for two hours.                             -> have been dancing            | I have been dancing at school for two hours.
+  She ___ a song for two hours.                              -> has been singing             | She has been singing a song for two hours.
+  They ___ math for two hours.                               -> have been teaching           | They have been teaching math for two hours.
+== Hard · Past Perfect Continuous  (pista: Use had + been + the verb + -ing.)
+  I ___ video games for an hour before dinner.               -> had been playing             | I had been playing video games for an hour before dinner.
+  She ___ lunch for an hour before dinner.                   -> had been eating              | She had been eating lunch for an hour before dinner.
+  They ___ a book for an hour before dinner.                 -> had been reading             | They had been reading a book for an hour before dinner.
+  He ___ a letter for an hour before dinner.                 -> had been writing             | He had been writing a letter for an hour before dinner.
+  We ___ in the park for an hour before dinner.              -> had been running             | We had been running in the park for an hour before dinner.
+  You ___ with friends for an hour before dinner.            -> had been talking             | You had been talking with friends for an hour before dinner.
+  I ___ to music for an hour before dinner.                  -> had been listening           | I had been listening to music for an hour before dinner.
+  She ___ a question for an hour before dinner.              -> had been asking              | She had been asking a question for an hour before dinner.
+  They ___ the phone for an hour before dinner.              -> had been answering           | They had been answering the phone for an hour before dinner.
+  He ___ English for an hour before dinner.                  -> had been learning            | He had been learning English for an hour before dinner.
+  We ___ in the afternoon for an hour before dinner.         -> had been sleeping            | We had been sleeping in the afternoon for an hour before dinner.
+  You ___ the guitar for an hour before dinner.              -> had been practicing          | You had been practicing the guitar for an hour before dinner.
+  I ___ at school for an hour before dinner.                 -> had been dancing             | I had been dancing at school for an hour before dinner.
+  She ___ a song for an hour before dinner.                  -> had been singing             | She had been singing a song for an hour before dinner.
+  They ___ math for an hour before dinner.                   -> had been teaching            | They had been teaching math for an hour before dinner.
+== Hard · Future Perfect  (pista: Use will have + the past participle.)
+  I ___ video games by tomorrow.                             -> will have played             | I will have played video games by tomorrow.
+  She ___ lunch by tomorrow.                                 -> will have eaten              | She will have eaten lunch by tomorrow.
+  They ___ a book by tomorrow.                               -> will have read               | They will have read a book by tomorrow.
+  He ___ a letter by tomorrow.                               -> will have written            | He will have written a letter by tomorrow.
+  We ___ in the park by tomorrow.                            -> will have run                | We will have run in the park by tomorrow.
+  You ___ with friends by tomorrow.                          -> will have talked             | You will have talked with friends by tomorrow.
+  I ___ to music by tomorrow.                                -> will have listened           | I will have listened to music by tomorrow.
+  She ___ a question by tomorrow.                            -> will have asked              | She will have asked a question by tomorrow.
+  They ___ the phone by tomorrow.                            -> will have answered           | They will have answered the phone by tomorrow.
+  He ___ English by tomorrow.                                -> will have learned / will have learnt | He will have learned English by tomorrow.
+  We ___ in the afternoon by tomorrow.                       -> will have slept              | We will have slept in the afternoon by tomorrow.
+  You ___ the guitar by tomorrow.                            -> will have practiced          | You will have practiced the guitar by tomorrow.
+  I ___ at school by tomorrow.                               -> will have danced             | I will have danced at school by tomorrow.
+  She ___ a song by tomorrow.                                -> will have sung               | She will have sung a song by tomorrow.
+  They ___ math by tomorrow.                                 -> will have taught             | They will have taught math by tomorrow.
+== Hard · Future Perfect Continuous  (pista: Use will have been + the verb + -ing.)
+  I ___ video games for three hours by noon.                 -> will have been playing       | I will have been playing video games for three hours by noon.
+  She ___ lunch for three hours by noon.                     -> will have been eating        | She will have been eating lunch for three hours by noon.
+  They ___ a book for three hours by noon.                   -> will have been reading       | They will have been reading a book for three hours by noon.
+  He ___ a letter for three hours by noon.                   -> will have been writing       | He will have been writing a letter for three hours by noon.
+  We ___ in the park for three hours by noon.                -> will have been running       | We will have been running in the park for three hours by noon.
+  You ___ with friends for three hours by noon.              -> will have been talking       | You will have been talking with friends for three hours by noon.
+  I ___ to music for three hours by noon.                    -> will have been listening     | I will have been listening to music for three hours by noon.
+  She ___ a question for three hours by noon.                -> will have been asking        | She will have been asking a question for three hours by noon.
+  They ___ the phone for three hours by noon.                -> will have been answering     | They will have been answering the phone for three hours by noon.
+  He ___ English for three hours by noon.                    -> will have been learning      | He will have been learning English for three hours by noon.
+  We ___ in the afternoon for three hours by noon.           -> will have been sleeping      | We will have been sleeping in the afternoon for three hours by noon.
+  You ___ the guitar for three hours by noon.                -> will have been practicing    | You will have been practicing the guitar for three hours by noon.
+  I ___ at school for three hours by noon.                   -> will have been dancing       | I will have been dancing at school for three hours by noon.
+  She ___ a song for three hours by noon.                    -> will have been singing       | She will have been singing a song for three hours by noon.
+  They ___ math for three hours by noon.                     -> will have been teaching      | They will have been teaching math for three hours by noon.
+== Hard · Conditional Perfect  (pista: Use would have + the past participle.)
+  I ___ video games if it had been possible.                 -> would have played            | I would have played video games if it had been possible.
+  She ___ lunch if it had been possible.                     -> would have eaten             | She would have eaten lunch if it had been possible.
+  They ___ a book if it had been possible.                   -> would have read              | They would have read a book if it had been possible.
+  He ___ a letter if it had been possible.                   -> would have written           | He would have written a letter if it had been possible.
+  We ___ in the park if it had been possible.                -> would have run               | We would have run in the park if it had been possible.
+  You ___ with friends if it had been possible.              -> would have talked            | You would have talked with friends if it had been possible.
+  I ___ to music if it had been possible.                    -> would have listened          | I would have listened to music if it had been possible.
+  She ___ a question if it had been possible.                -> would have asked             | She would have asked a question if it had been possible.
+  They ___ the phone if it had been possible.                -> would have answered          | They would have answered the phone if it had been possible.
+  He ___ English if it had been possible.                    -> would have learned / would have learnt | He would have learned English if it had been possible.
+  We ___ in the afternoon if it had been possible.           -> would have slept             | We would have slept in the afternoon if it had been possible.
+  You ___ the guitar if it had been possible.                -> would have practiced         | You would have practiced the guitar if it had been possible.
+  I ___ at school if it had been possible.                   -> would have danced            | I would have danced at school if it had been possible.
+  She ___ a song if it had been possible.                    -> would have sung              | She would have sung a song if it had been possible.
+  They ___ math if it had been possible.                     -> would have taught            | They would have taught math if it had been possible.

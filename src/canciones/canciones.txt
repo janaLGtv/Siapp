@@ -1,0 +1,26 @@
+# Catalogo de la pantalla Songs. Una linea por cancion:
+#   id;titulo;artista;dificultad;tiempo verbal;destacada
+#
+#   - id:            nombre de su carpeta en src/canciones/<id>/. Ahi va portada.png
+#                    (mejor de 520x300 px). Si no hay portada, la tarjeta muestra un fondo de color.
+#                    Mas adelante, en la misma carpeta: audio.mp3 y letra.lrc (los pones tu).
+#   - dificultad:    EASY, MEDIUM o HARD
+#   - tiempo verbal: el que practica la cancion (PRESENT_SIMPLE, PAST_SIMPLE, PRESENT_PERFECT, ...)
+#   - destacada:     yes para que salga en "Featured songs"; no para que solo salga en su dificultad
+#
+# Uso privado: la letra y el audio no van en el codigo, se leen de la carpeta de cada cancion.
+
+# ---------- Easy ----------
+Wake-Up-Daily-Routines;Wake Up! Daily Routines Song for Kids;Dream English Kids;EASY;PRESENT_SIMPLE;no
+just-the-way-you-are;Just the Way You Are;Bruno Mars;EASY;PRESENT_SIMPLE;no
+yesterday;Yesterday;The Beatles;EASY;PAST_SIMPLE;no
+
+# ---------- Medium ----------
+mr-brightside;Mr. Brightside;The Killers;MEDIUM;PAST_CONTINUOUS;no
+have-you-ever-seen-the-rain;Have You Ever Seen the Rain;Creedence Clearwater Revival;MEDIUM;PRESENT_PERFECT;no
+bohemian-rhapsody;Bohemian Rhapsody;Queen;MEDIUM;PAST_PERFECT;yes
+
+# ---------- Hard ----------
+working-on-the-railroad;I've Been Working on the Railroad;Traditional;HARD;PRESENT_PERFECT_CONTINUOUS;yes
+thinking-about-you;I've Been Thinking About You;Londonbeat;HARD;PRESENT_PERFECT_CONTINUOUS;no
+should-have-known-better;I Should Have Known Better;The Beatles;HARD;CONDITIONAL_PERFECT;no

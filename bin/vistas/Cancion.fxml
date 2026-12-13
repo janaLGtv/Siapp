@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- Juego de una cancion. Las lineas de la letra las agrega CancionController
+     leyendo src/canciones/<id>/letra.lrc -->
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ProgressBar?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Region?>
+<?import javafx.scene.layout.VBox?>
+
+<BorderPane prefHeight="640.0" prefWidth="920.0" styleClass="fondo-canciones" stylesheets="@../estilos/app.css" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controladores.CancionController">
+   <top>
+      <VBox spacing="8.0" styleClass="cabecera">
+         <children>
+            <HBox alignment="CENTER_LEFT" spacing="16.0">
+               <children>
+                  <Label styleClass="marca" text="SiaPP" />
+                  <VBox>
+                     <children>
+                        <Label fx:id="titulo" styleClass="titulo-juego-cancion" text="Song title" />
+                        <Label fx:id="artista" styleClass="nivel" text="Artist" />
+                     </children>
+                  </VBox>
+                  <Region HBox.hgrow="ALWAYS" />
+                  <Label fx:id="tiempoVerbal" styleClass="nivel" text="Practice: Past Simple" />
+                  <Label fx:id="puntos" styleClass="puntos" text="XP 0" />
+                  <Button onAction="#volver" styleClass="boton-secundario" text="Back" />
+               </children>
+            </HBox>
+            <HBox alignment="CENTER_LEFT" spacing="12.0">
+               <children>
+                  <Label fx:id="progreso" styleClass="progreso" text="Line 1 of 8" />
+                  <ProgressBar fx:id="barraProgreso" maxWidth="Infinity" progress="0.0" HBox.hgrow="ALWAYS" />
+               </children>
+            </HBox>
+         </children>
+      </VBox>
+   </top>
+   <center>
+      <VBox spacing="14.0">
+         <padding>
+            <Insets bottom="20.0" left="28.0" right="28.0" top="16.0" />
+         </padding>
+         <children>
+            <!-- Juego: letra + respuesta -->
+            <VBox fx:id="panelJuego" spacing="14.0" VBox.vgrow="ALWAYS">
+               <children>
+                  <ScrollPane fx:id="desplazamiento" fitToWidth="true" styleClass="caja-letra" VBox.vgrow="ALWAYS">
+                     <content>
+                        <VBox fx:id="lineas" spacing="6.0">
+                           <padding>
+                              <Insets bottom="16.0" left="20.0" right="20.0" top="16.0" />
+                           </padding>
+                           <children>
+                              <Label styleClass="linea-letra" text="(Preview: the lyrics are added when the app runs)" />
+                              <Label styleClass="linea-letra, linea-actual" text="Yesterday I _____ to the park" />
+                           </children>
+                        </VBox>
+                     </content>
+                  </ScrollPane>
+                  <!-- Fila 1: cantar la linea resaltada (centrado) -->
+                  <VBox alignment="CENTER" spacing="4.0">
+                     <children>
+                        <Label styleClass="nota" text="The song stops after every line: write the missing verb (if there is one), then press Sing." />
+                     </children>
+                  </VBox>
+                  <!-- Fila 2: escribir el verbo -->
+                  <HBox alignment="CENTER" spacing="10.0">
+                     <children>
+                        <TextField fx:id="respuesta" onAction="#comprobar" prefWidth="300.0" promptText="Write the verb you heard" />
+                        <Button fx:id="cantar" minWidth="-Infinity" onAction="#cantar" prefHeight="45.0" prefWidth="180.0" style="-fx-background-color: #2e9e5b; -fx-text-fill: white; -fx-font-size: 16px; -fx-font-weight: bold; -fx-cursor: hand; -fx-border-radius: none; -fx-background-radius: none;" text="Sing" />
+                        <Button fx:id="comprobar" minWidth="-Infinity" onAction="#comprobar" prefHeight="45.0" prefWidth="87.0" style="-fx-border-radius: none; -fx-background-radius: none; -fx-background-color: #3ed67b; -fx-border-color: #33994B;" text="Check" />
+                        <Button fx:id="pista" minWidth="-Infinity" onAction="#mostrarPista" prefHeight="46.0" prefWidth="79.0" style="-fx-background-radius: none; -fx-background-color: #3ed67b; -fx-border-color: #33994B;" text="Clue" />
+                     </children>
+                  </HBox>
+                  <!-- Fila 3: controlar la cancion y pasar de linea -->
+                  <HBox alignment="CENTER" spacing="10.0" style="-fx-background-color: #EDE9E3;">
+                     <children>
+                        <Button fx:id="reproducir" minWidth="-Infinity" onAction="#reproducir" prefWidth="110.0" styleClass="boton-escuchar" text="Play" />
+                        <Button fx:id="repetir" minWidth="-Infinity" onAction="#repetir" styleClass="boton-play" text="Replay line" />
+                        <Button fx:id="verRespuesta" minWidth="-Infinity" onAction="#verRespuesta" styleClass="boton-mostrar" text="Show answer" />
+                        <Button fx:id="saltar" minWidth="-Infinity" onAction="#saltarLinea" prefWidth="120.0" styleClass="boton-saltar" text="Skip line" />
+                     </children>
+                  </HBox>
+                  <Label fx:id="mensaje" alignment="CENTER" maxWidth="Infinity" styleClass="mensaje" text="Press Play." wrapText="true" />
+                  <Label styleClass="nota" text="Next line continues the song. Skip line jumps a line without completing it. Grade = lines with blanks completed without help." />
+               </children>
+            </VBox>
+
+            <!-- Resultados -->
+            <VBox fx:id="panelResultados" alignment="CENTER" managed="false" spacing="16.0" visible="false" VBox.vgrow="ALWAYS">
+               <children>
+                  <Label styleClass="titulo-resultados" text="Song complete!" />
+                  <Label fx:id="resumen" styleClass="numero-resultado" text="★★★   8 of 8 lines (100%)" />
+                  <Label fx:id="detalleResultados" styleClass="nota" text="First try: 8 of 8" textAlignment="CENTER" wrapText="true" />
+                  <HBox alignment="CENTER" spacing="12.0">
+                     <children>
+                        <Button onAction="#reiniciar" styleClass="boton-principal" text="Play again" />
+                        <Button onAction="#volver" styleClass="boton-secundario" text="Back to songs" />
+                     </children>
+                  </HBox>
+               </children>
+            </VBox>
+         </children>
+      </VBox>
+   </center>
+</BorderPane>

@@ -1,0 +1,22 @@
+# Verbos de FlashCards y Sentences (los usan Easy, Medium y Hard), en el orden en que aparecen.
+# Formato de cada linea:  verbo;traduccion;imagen;pasado;forma-ing;participio;complemento
+#   - La imagen va en esta misma carpeta.
+#   - Si una forma acepta dos opciones, separalas con /  (ejemplo: learned/learnt).
+#   - complemento: lo que va despues del verbo en Sentences. Cambialo para que coincida
+#     con lo que muestra cada imagen ("She plays video games every day.").
+#   - Las lineas que empiezan con # se ignoran.
+play;jugar;play.png;played;playing;played;video games
+eat;comer;eat.png;ate;eating;eaten;lunch
+read;leer;read.png;read;reading;read;a book
+write;escribir;write.png;wrote;writing;written;a letter
+run;correr;run.png;ran;running;run;in the park
+talk;hablar;talk.png;talked;talking;talked;with friends
+listen;escuchar;listen.png;listened;listening;listened;to music
+ask;preguntar;ask.png;asked;asking;asked;a question
+answer;responder;answer.png;answered;answering;answered;the phone
+learn;aprender;learn.png;learned/learnt;learning;learned/learnt;English
+sleep;dormir;sleep.png;slept;sleeping;slept;in the afternoon
+practice;practicar;practice.png;practiced;practicing;practiced;the guitar
+dance;bailar;dance.png;danced;dancing;danced;at school
+sing;cantar;sing.png;sang;singing;sung;a song
+teach;enseñar;teach.png;taught;teaching;taught;math

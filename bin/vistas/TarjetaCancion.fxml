@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- Tarjeta de una cancion. La crea CancionesController una vez por cancion.
+     Lo que cambies aqui (tamaños, colores, orden) se aplica a todas las tarjetas.
+     Los textos son vista previa: el controlador pone los de cada cancion. -->
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox fx:id="tarjeta" prefWidth="260.0" styleClass="tarjeta-cancion" stylesheets="@../estilos/app.css" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controladores.TarjetaCancionController">
+   <children>
+      <StackPane prefHeight="150.0" prefWidth="260.0">
+         <children>
+            <ImageView fx:id="portada" fitHeight="150.0" fitWidth="260.0" />
+            <StackPane fx:id="sinPortada" prefHeight="150.0" prefWidth="260.0" styleClass="portada-easy">
+               <children>
+                  <Label styleClass="nota-portada" text="♪" />
+               </children>
+            </StackPane>
+            <Label fx:id="etiquetaDificultad" styleClass="etiqueta-dificultad, dificultad-easy" text="Easy" StackPane.alignment="TOP_RIGHT" />
+         </children>
+      </StackPane>
+      <VBox spacing="3.0">
+         <padding>
+            <Insets bottom="12.0" left="12.0" right="12.0" top="10.0" />
+         </padding>
+         <children>
+            <Label fx:id="titulo" styleClass="titulo-cancion" text="Song title" />
+            <Label fx:id="artista" styleClass="artista-cancion" text="Artist" />
+            <Label fx:id="detalle" styleClass="detalle-cancion" text="Practice: Present Simple" />
+         </children>
+      </VBox>
+   </children>
+</VBox>
