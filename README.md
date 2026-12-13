@@ -4,7 +4,7 @@ Aplicación de escritorio para que estudiantes que ya tienen una base de inglés
 
 > **Capturas de pantalla:** 
 ![Menú](docs/menu.png)
-![Actividades](docs/actividades.png)
+![Actividades](docs/Actividades.png)
 ![Ejercicio](docs/ejercicio.png)
 ![Cancion](docs/cancion.png)
 
