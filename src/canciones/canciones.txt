@@ -11,16 +11,15 @@
 # Uso privado: la letra y el audio no van en el codigo, se leen de la carpeta de cada cancion.
 
 # ---------- Easy ----------
-Wake-Up-Daily-Routines;Wake Up! Daily Routines Song for Kids;Dream English Kids;EASY;PRESENT_SIMPLE;no
+Wake-Up-Daily-Routines;Wake Up! Daily Routines Song for Kids;Dream English Kids;EASY;PRESENT_SIMPLE;yes
 just-the-way-you-are;Just the Way You Are;Bruno Mars;EASY;PRESENT_SIMPLE;no
-yesterday;Yesterday;The Beatles;EASY;PAST_SIMPLE;no
+yesterday;Yesterday;The Beatles;EASY;PAST_SIMPLE;yes
 
 # ---------- Medium ----------
-Past-Continuous;Past Continuous Song;Rockin' English;MEDIUM;PAST_CONTINUOUS;no
+Past-Continuous;Past Continuous Song;Rockin' English;MEDIUM;PAST_CONTINUOUS;yes
 Present-Perfect;Present Perfect (B1);Learn English With Songs;MEDIUM;PRESENT_PERFECT;no
-Past-Perfect;Past Perfect;Learn English With Songs;MEDIUM;PAST_PERFECT;yes
+
 
 # ---------- Hard ----------
-Present-Perfect-Continuous; Present Perfect Continuous(B2);Learn English With Songs;HARD;PRESENT_PERFECT_CONTINUOUS;yes
-thinking-about-you;I've Been Thinking About You;Londonbeat;HARD;PRESENT_PERFECT_CONTINUOUS;no
-Third-Conditional;Third Conditional (C1);Learn English With Songs;HARD;CONDITIONAL_PERFECT;no
+Present-Perfect-Continuous; Present Perfect Continuous(B2);Learn English With Songs;HARD;PRESENT_PERFECT_CONTINUOUS;no
+Conditionals-Song;Conditionals Song;Rockin' English;HARD;CONDITIONAL_PERFECT;no
