@@ -16,11 +16,11 @@ just-the-way-you-are;Just the Way You Are;Bruno Mars;EASY;PRESENT_SIMPLE;no
 yesterday;Yesterday;The Beatles;EASY;PAST_SIMPLE;no
 
 # ---------- Medium ----------
-mr-brightside;Mr. Brightside;The Killers;MEDIUM;PAST_CONTINUOUS;no
-have-you-ever-seen-the-rain;Have You Ever Seen the Rain;Creedence Clearwater Revival;MEDIUM;PRESENT_PERFECT;no
-bohemian-rhapsody;Bohemian Rhapsody;Queen;MEDIUM;PAST_PERFECT;yes
+Past-Continuous;Past Continuous Song;Rockin' English;MEDIUM;PAST_CONTINUOUS;no
+Present-Perfect;Present Perfect (B1);Learn English With Songs;MEDIUM;PRESENT_PERFECT;no
+Past-Perfect;Past Perfect;Learn English With Songs;MEDIUM;PAST_PERFECT;yes
 
 # ---------- Hard ----------
-working-on-the-railroad;I've Been Working on the Railroad;Traditional;HARD;PRESENT_PERFECT_CONTINUOUS;yes
+Present-Perfect-Continuous; Present Perfect Continuous(B2);Learn English With Songs;HARD;PRESENT_PERFECT_CONTINUOUS;yes
 thinking-about-you;I've Been Thinking About You;Londonbeat;HARD;PRESENT_PERFECT_CONTINUOUS;no
-should-have-known-better;I Should Have Known Better;The Beatles;HARD;CONDITIONAL_PERFECT;no
+Third-Conditional;Third Conditional (C1);Learn English With Songs;HARD;CONDITIONAL_PERFECT;no
