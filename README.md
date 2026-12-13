@@ -226,7 +226,7 @@ Ranking con estadísticas y Top 3, niveles intermedio y avanzado con generador d
 
 ## Autores
 * **Jana Carolina** (GitHub: [@janaLGtv](https://github.com)) 
-* **Kevin Apaza** (GitHub: [@Kevin inserta tu git](https://github.com)) 
+* **Kevin Apaza** (GitHub: [@kevinatorrez](https://github.com)) 
 * **Materia:** [Metodos y taller de programacion]
 * **Institución:** [UMSS-Universidad Mayor de Sansimon]
 
