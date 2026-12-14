@@ -59,11 +59,44 @@ git clone <URL-DEL-REPOSITORIO>
 cd <CARPETA-DEL-REPOSITORIO>
 ```
 
-### 2. Revisar las dependencias
+### 2. Instalar JDK, JavaFX y configurar las rutas
 
-- Las librerías de `lib/` (`vosk`, `jna`, `javax.mail`, `activation`) vienen con el proyecto.
-- Comprueba que el modelo de Vosk esté en `modelos/vosk-model-small-en-us-0.15/`.
-- Si tu JavaFX no está en `C:\java\javafx-sdk-21.0.12`, cambia esa ruta en `.vscode/launch.json` (`vmArgs`) y en `.vscode/settings.json`.
+**JDK 21:** instálalo en cualquier carpeta (por ejemplo, desde <https://adoptium.net>). No necesita una ruta fija, pero debe estar instalado. Comprueba la versión en una terminal con `java -version`.
+
+**JavaFX SDK 21:**
+
+1. Descarga el SDK para Windows en <https://gluonhq.com/products/javafx/> y descomprímelo.
+2. Copia la carpeta resultante a `C:\java\`, de modo que quede `C:\java\javafx-sdk-21.0.12\lib`.
+
+Si lo colocas **en esa ruta exacta**, no tienes que cambiar nada. Si usas otra carpeta o versión, edita estos dos archivos del proyecto:
+
+- **`.vscode/launch.json`**: en `vmArgs`, cambia la ruta después de `--module-path`:
+
+  ```json
+  "vmArgs": "--module-path C:/TU/RUTA/javafx-sdk-21.x.x/lib --add-modules javafx.controls,javafx.fxml,javafx.media"
+  ```
+
+- **`.vscode/settings.json`**: cambia la misma ruta en `java.debug.settings.vmArgs` y en cada línea de `java.project.referencedLibraries` que apunta a `javafx...jar`:
+
+  ```json
+  "java.debug.settings.vmArgs": "--module-path C:/TU/RUTA/javafx-sdk-21.x.x/lib --add-modules javafx.controls,javafx.fxml,javafx.media",
+  "java.project.referencedLibraries": [
+      "lib/**/*.jar",
+      "C:\\TU\\RUTA\\javafx-sdk-21.x.x\\lib\\*.jar"
+  ]
+  ```
+
+En las rutas de `launch.json` y de `vmArgs` usa `/`. En `referencedLibraries` usa `\\` o `/`.
+
+Si VS Code no detecta el JDK 21, indícale dónde está agregando en `settings.json`:
+
+```json
+"java.configuration.runtimes": [
+    { "name": "JavaSE-21", "path": "C:/RUTA/AL/JDK-21", "default": true }
+]
+```
+
+**Modelo de voz:** comprueba que exista `modelos/vosk-model-small-en-us-0.15/`. Las librerías de `lib/` ya vienen con el proyecto.
 
 ### 3a. Ejecutar desde Visual Studio Code (recomendado)
 
@@ -232,4 +265,4 @@ Ranking con estadísticas y Top 3, niveles intermedio y avanzado con generador d
 
 ## Licencia
 
-`Este proyecto fue desarrollado exclusivamente con fines académicos. El código fuente está disponible para consulta y aprendizaje bajo la licencia **MIT**
+Este proyecto fue desarrollado con fines académicos y se distribuye bajo la licencia **MIT**.
