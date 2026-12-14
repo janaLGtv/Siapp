@@ -7,6 +7,7 @@ Aplicación de escritorio para que estudiantes que ya tienen una base de inglés
 ![Actividades](docs/Actividades.png)
 ![Ejercicio](docs/ejercicio.png)
 ![Cancion](docs/cancion.png)
+![Ranking Ejemplo](docs/ranking.png)
 
 ## Contenido
 
